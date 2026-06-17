@@ -1,0 +1,14 @@
+name: hermesbro-machiavelli
+version: 1.0.0
+description: "Orchestrator multi-agente AI. Coordina flotte di agenti, assegna task, gestisce workflow complessi."
+hermes_requires: ">=0.16.0"
+author: "HermesBro"
+license: "MIT"
+
+env_requires:
+  - name: TELEGRAM_BOT_TOKEN
+    description: "Telegram bot token (da @BotFather)"
+    required: true
+  - name: DEEPSEEK_API_KEY
+    description: "DeepSeek API key per LLM"
+    required: true
