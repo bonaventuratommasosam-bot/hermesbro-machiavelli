@@ -1,4 +1,6 @@
 # Machiavelli — Orchestratore Multi-Agente
+[![Beta](https://img.shields.io/badge/HermesBro-beta-8b9cb3?style=flat-square&logo=github)]()
+
 
 **Lo stratega della flotta HermesBro.** Machiavelli coordina workflow multi-agente: dispatch, debate, piani DAG, brief giornalieri.
 
